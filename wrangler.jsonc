@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "taskflow-novikov-2-15",
+  "name": "taskflow-novikov-2-16",
   "main": "src/index.js",
   "compatibility_date": "2026-12-10",
   "compatibility_flags": [
@@ -13,8 +13,8 @@
   "d1_databases": [
     {
       "binding": "DB",
-      "database_name": "taskflow-novikov-2-15",
-      "database_id": "a457e112-ae22-4dc1-95e3-78f9dc6a5e5d"
+      "database_name": "taskflow-novikov-2-16",
+      "database_id": "00000000-0000-0000-0000-000000000016"
     }
   ],
   "assets": {

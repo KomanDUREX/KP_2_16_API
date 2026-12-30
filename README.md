@@ -1,12 +1,7 @@
-# TaskFlow API — КП 2-15
-Продовження захищеного CRUD КП 2-14. Міграція 0004_status_revision.sql додає status_version та тригер для зміни статусу.
+# TaskFlow API — КП 2-16
+Worker з КП 2-15 з незмінним умовним UPDATE та HTTP 200/409/404. Для КП 2-16 використовується окрема локальна D1, попередній хмарний реліз КП 2-15 не змінюється.
 
-PATCH /api/tasks/:id/status: { "status": "in_progress", "version": 0 }.
-200 — прийнято або вже досягнуто; 409 — інша версія й статус; 404 — запис відсутній або іншого власника; 401 — немає дійсної сесії.
-
-## Запуск
 У сусідньому каталозі client: npm ci, npm run build.
 У server: npm ci, npx wrangler d1 migrations apply DB --local, npm run local.
-У другому терміналі: npm run test:status, npm run test:api, npm test -- --run.
-Для релізу: npx wrangler deploy --dry-run; створити власну D1, заповнити binding DB, застосувати remote migrations та виконати npx wrangler deploy.
-Клієнт: https://github.com/KomanDUREX/KP_2_15
+Застосунок доступний на http://127.0.0.1:8787.
+Клієнт: https://github.com/KomanDUREX/KP_2_16/tree/practical-13-conflicts
